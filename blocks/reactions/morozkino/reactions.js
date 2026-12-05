@@ -92,7 +92,7 @@
       period = cards.length * step;
       position = oldStep ? wrap(position * step / oldStep, period) : 0;
       // Even the longest clip fits in a pass on the narrowest supported phone.
-      speed = Math.min(12, Math.max(3, viewport / 68));
+      speed = Math.min(14, Math.max(3.5, viewport / 58));
       rail.classList.add('is-ready');
       sync();
     }
